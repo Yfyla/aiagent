@@ -1,0 +1,13 @@
+# Secrets and Keys
+.env
+credentials.json
+token.json
+
+# Python Environment
+.venv/
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+.vscode/
